@@ -1,0 +1,22 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Packaged browser extension builds & signing keys
+*.zip
+*.xpi
+*.crx
+*.pem
+web-ext-artifacts/
+dist/
+build/
+
+# Logs & temporary files
+*.log
+npm-debug.log*
