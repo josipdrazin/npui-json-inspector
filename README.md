@@ -2,6 +2,8 @@
 
 A lightweight browser sidebar extension for Firefox and Chrome/Edge that turns raw JSON endpoints, `.json` files, and embedded JSON payloads into an interactive `TreeView` and sortable `GridView`.
 
+![Preview Screenshot](preview.png)
+
 ## Features
 * **Automatic JSON Detection:** Parses `application/json` responses, `.json` URLs, GitHub `.json` blobs, and embedded `<script type="application/json">` payloads.
 * **Live Search & Highlighting:** Filter keys and primitive values in real time with `<mark>` match highlighting and automatic parent branch expansion.
