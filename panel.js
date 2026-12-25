@@ -1,3 +1,10 @@
+/*  Visit my other projects on github  */
+/* https://github.com/josipdrazin/html-slideshow-builder */
+/* https://github.com/josipdrazin/npp-edge-dock */
+/* https://github.com/josipdrazin/jn-npp-ui */
+/* https://github.com/josipdrazin/npui-json-inspector */
+/* https://github.com/josipdrazin/npui-outliner-ext */
+
 (function() {
   var COMMENT_REGEX = /(?:\/\/|<#|#|\/\*|--)\s*(TODO|FIXME|NOTE|HACK|BUG|OPTIMIZE|REVIEW|BOOKMARK|SECTION):\s*((?:[^\r\n*#]|\*(?!\/)|#(?!>))*)/i;
 
