@@ -6,7 +6,9 @@
   "permissions": [
     "activeTab",
     "clipboardWrite",
-    "tabs"
+    "storage",
+    "tabs",
+    "sidePanel"
   ],
   "background": {
     "scripts": ["background.js"],
