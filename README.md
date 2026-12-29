@@ -27,7 +27,17 @@ A lightweight browser sidebar extension for Firefox and Chrome/Edge that turns r
 
 ---
 
-## Support
-If my works helped you in any way, you can [support the project via Revolut](https://revolut.me/josipdrazin).
+## Support This Project
+
+If these tools save you time and you'd like to support further development, you can **[support the project via Revolut](https://revolut.me/josipdrazin)** (supports cards, Apple Pay, Google Pay, and Revolut transfers).
+
+Other ways to help:
+- ⭐ **Star the repository** so more Notepad++ users can discover it
+- 🐛 **Report bugs or suggest features** by opening an issue
+
 
 ---
+
+## License
+
+MIT
